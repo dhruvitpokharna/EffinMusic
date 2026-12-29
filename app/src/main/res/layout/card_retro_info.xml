@@ -27,7 +27,6 @@
             app:layout_constraintHorizontal_bias="0"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
-
         
         <code.name.monkey.retromusic.views.ListItemView
             android:id="@+id/appGithub"
